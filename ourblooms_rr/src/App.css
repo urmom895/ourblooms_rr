@@ -1,0 +1,826 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caprasimo&family=Outfit:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  font-family: 'Outfit', sans-serif;
+  color: #302923;
+  background-color: #ffffff;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+}
+
+.display1 {
+  font-family: 'Caprasimo', cursive;
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 110%;
+}
+
+.heading1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 120%;
+}
+
+.heading2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 130%;
+}
+
+.heading3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 130%;
+}
+
+.heading4 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 140%;
+}
+
+.paragraph1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 150%;
+}
+
+.paragraph2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 150%;
+}
+
+.caption1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 140%;
+}
+
+.caption2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 140%;
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  border: none;
+  background-color: #595959;
+  margin: 20px 0;
+}
+
+.yellow-button {
+  display: inline-block;
+  background-color: #f4d35e;
+  color: #302923;
+  padding: 12px 22px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+}
+
+.yellow-button:hover {
+  background-color: #e8c344;
+}
+
+/* HOME PAGE */
+
+.home-page {
+  width: 100%;
+  background-color: #ffffff;
+  color: #302923;
+  overflow: hidden;
+}
+
+.home-hero {
+  width: 100%;
+  padding: 25px 7% 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.home-logo {
+  display: block;
+  width: 180px;
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto 25px;
+}
+
+.home-hero-image {
+  display: block;
+  width: 100%;
+  height: 390px;
+  overflow: hidden;
+  border-radius: 18px;
+}
+
+.home-hero-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.eyebrow {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-bottom: 15px;
+}
+
+.who-we-are {
+  max-width: 650px;
+  margin: 60px auto;
+  padding: 0 25px;
+  text-align: center;
+}
+
+.who-we-are h2 {
+  font-size: 23px;
+  line-height: 1.25;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.flower-carousel {
+  width: 100%;
+  overflow: hidden;
+  padding: 15px 0 35px;
+}
+
+.flower-carousel-track {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: max-content;
+}
+
+.flower-carousel-track img {
+  width: 220px;
+  height: 155px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.what-we-do {
+  width: 100%;
+  padding: 25px 6%;
+}
+
+.what-we-do-heading {
+  text-align: center;
+  padding: 20px 0 35px;
+  border-bottom: 1px solid #bdbdbd;
+}
+
+.what-we-do-heading h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.what-we-do-heading p {
+  font-size: 12px;
+}
+
+.services-list {
+  width: 100%;
+}
+
+.service-card {
+  min-height: 300px;
+  padding: 35px 15px;
+  border-bottom: 1px solid #bdbdbd;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.service-card h3 {
+  font-size: 25px;
+  margin-bottom: 30px;
+}
+
+.service-card img {
+  width: 75px;
+  height: 75px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 35px;
+}
+
+.service-card h2 {
+  font-size: 25px;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.service-card p {
+  max-width: 420px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.work-with-us {
+  width: 100%;
+  padding: 35px 7%;
+}
+
+.work-with-us-image {
+  display: block;
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.work-with-us-content {
+  max-width: 450px;
+  margin: 35px auto;
+  text-align: center;
+}
+
+.work-with-us-content h2 {
+  font-size: 23px;
+  line-height: 1.25;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* ABOUT PAGE */
+
+.about-page {
+  width: 100%;
+  background-color: #ffffff;
+  color: #222222;
+  overflow: hidden;
+}
+
+.about-main-title {
+  padding: 35px 7%;
+  font-family: 'Caprasimo', cursive;
+  font-size: 65px;
+  text-align: left;
+}
+
+.about-story {
+  width: 100%;
+  padding: 40px 8%;
+}
+
+.about-story-top {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 35px;
+  text-align: left;
+}
+
+.about-label {
+  font-size: 11px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.about-owner-image {
+  width: 260px;
+  height: 310px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.about-owner {
+  margin-top: 15px;
+  text-align: left;
+}
+
+.about-owner h3 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.about-owner p {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.about-intro {
+  max-width: 850px;
+  margin: 45px auto 30px;
+  text-align: center;
+  font-size: 30px;
+  line-height: 1.3;
+}
+
+.about-story-text {
+  width: 100%;
+  max-width: 1100px;
+  margin: 35px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.about-story-text p {
+  width: 100%;
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.flower-section {
+  width: 100%;
+  padding: 35px 7%;
+}
+
+.about-flowers {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.about-flowers img {
+  display: block;
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.about-ending {
+  width: 100%;
+  padding: 20px 7% 40px;
+}
+
+.about-tulip-image {
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.about-ending-content {
+  max-width: 650px;
+  margin: 30px auto;
+  text-align: center;
+}
+
+.about-ending-content p {
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+/* GALLERY PAGE */
+
+.gallery-page {
+  width: 100%;
+  padding: 30px 6%;
+  background-color: #ffffff;
+  color: #222222;
+}
+
+.gallery-header {
+  padding: 20px 0 35px;
+}
+
+.gallery-header h1 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.gallery-products {
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  gap: 20px;
+  padding-bottom: 40px;
+  border-bottom: 2px dotted #bdbdbd;
+}
+
+.gallery-category {
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px 15px;
+}
+
+.gallery-card {
+  width: 100%;
+}
+
+.gallery-card-title {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+.gallery-card-title h2 {
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.gallery-card-title p {
+  font-size: 9px;
+}
+
+.gallery-card img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+/* GALLERY SERVICES */
+
+.gallery-services {
+  width: 100%;
+  padding: 40px 7%;
+}
+
+.gallery-service {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 35px;
+  padding: 25px 0;
+  border-bottom: 1px solid #bdbdbd;
+}
+
+.gallery-service h2 {
+  font-size: 25px;
+  line-height: 1.1;
+  margin-bottom: 15px;
+}
+
+.gallery-service p {
+  max-width: 350px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.gallery-service picture {
+  display: block;
+  width: 100%;
+}
+
+.gallery-service img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* GALLERY WORK WITH US */
+
+.gallery-work {
+  max-width: 400px;
+  margin: 45px auto;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+.gallery-work h2 {
+  font-size: 22px;
+  line-height: 1.3;
+  margin-bottom: 25px;
+}
+
+/* TABLET */
+
+@media (min-width: 800px) and (max-width: 1279px) {
+  .home-hero {
+    padding: 25px 6% 0;
+  }
+
+  .home-logo {
+    width: 160px;
+  }
+
+  .home-hero-image {
+    height: 295px;
+  }
+
+  .who-we-are {
+    max-width: 500px;
+    margin: 55px auto;
+  }
+
+  .flower-carousel-track img {
+    width: 155px;
+    height: 155px;
+  }
+
+  .service-card {
+    min-height: 280px;
+  }
+
+  .work-with-us-image {
+    height: 250px;
+  }
+
+  .about-main-title {
+    font-size: 55px;
+  }
+
+  .about-story {
+    padding: 35px 6%;
+  }
+
+  .about-intro {
+    font-size: 26px;
+  }
+
+  .about-owner-image {
+    width: 220px;
+    height: 260px;
+  }
+
+  .about-story-text {
+    gap: 25px;
+  }
+
+  .about-flowers img {
+    height: 210px;
+  }
+
+  .about-tulip-image {
+    height: 280px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-card img {
+    height: 190px;
+  }
+
+  .gallery-service h2 {
+    font-size: 22px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 799px) {
+  .home-hero {
+    padding: 20px 20px 0;
+  }
+
+  .home-logo {
+    width: 130px;
+    margin-bottom: 20px;
+  }
+
+  .home-hero-image {
+    height: 295px;
+    border-radius: 15px;
+  }
+
+  .who-we-are {
+    max-width: 300px;
+    margin: 55px auto;
+    padding: 0 15px;
+  }
+
+  .who-we-are h2,
+  .work-with-us-content h2 {
+    font-size: 17px;
+  }
+
+  .flower-carousel {
+    padding: 10px 0 25px;
+  }
+
+  .flower-carousel-track {
+    gap: 8px;
+  }
+
+  .flower-carousel-track img {
+    width: 120px;
+    height: 120px;
+    border-radius: 12px;
+  }
+
+  .what-we-do {
+    padding: 15px 25px;
+  }
+
+  .what-we-do-heading h2 {
+    font-size: 22px;
+  }
+
+  .what-we-do-heading p {
+    font-size: 10px;
+  }
+
+  .service-card {
+    min-height: 280px;
+    padding: 30px 10px;
+  }
+
+  .service-card h3 {
+    font-size: 21px;
+    margin-bottom: 25px;
+  }
+
+  .service-card img {
+    width: 75px;
+    height: 75px;
+    margin-bottom: 30px;
+  }
+
+  .service-card h2 {
+    max-width: 230px;
+    font-size: 19px;
+  }
+
+  .service-card p {
+    max-width: 240px;
+    font-size: 10px;
+  }
+
+  .work-with-us {
+    padding: 25px 20px;
+  }
+
+  .work-with-us-image {
+    height: 220px;
+  }
+
+  .work-with-us-content {
+    margin: 30px auto;
+  }
+
+  .about-main-title {
+    padding: 25px 20px;
+    font-size: 38px;
+  }
+
+  .about-story {
+    padding: 30px 20px;
+  }
+
+  .about-story-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .about-owner-image {
+    width: 100%;
+    height: auto;
+    max-height: 350px;
+    object-fit: cover;
+  }
+
+  .about-owner {
+    margin-top: 10px;
+  }
+
+  .about-intro {
+    margin: 35px auto 25px;
+    font-size: 22px;
+  }
+
+  .about-story-text {
+    flex-direction: column;
+    gap: 18px;
+    margin: 30px auto;
+  }
+
+  .about-story-text p {
+    font-size: 13px;
+  }
+
+  .flower-section {
+    padding: 25px 20px;
+  }
+
+  .about-flowers {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .about-flowers img {
+    height: 230px;
+  }
+
+  .about-ending {
+    padding: 20px;
+  }
+
+  .about-tulip-image {
+    height: 220px;
+  }
+
+  .about-ending-content {
+    margin: 30px auto;
+  }
+
+  .gallery-page {
+    padding: 20px;
+  }
+
+  .gallery-header {
+    padding: 20px 0 30px;
+  }
+
+  .gallery-header h1 {
+    font-size: 25px;
+  }
+
+  .gallery-products {
+    display: block;
+  }
+
+  .gallery-category {
+    margin-bottom: 25px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .gallery-card-title h2 {
+    font-size: 11px;
+  }
+
+  .gallery-card-title p {
+    font-size: 10px;
+  }
+
+  .gallery-card img {
+    height: 180px;
+  }
+
+  .gallery-services {
+    padding: 25px 0;
+  }
+
+  .gallery-service {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 20px 0;
+  }
+
+  .gallery-service h2 {
+    font-size: 22px;
+  }
+
+  .gallery-service img {
+    height: auto;
+    width: 100%;
+  }
+
+  .gallery-work {
+    margin: 30px auto;
+  }
+
+  .gallery-work h2 {
+    font-size: 19px;
+  }
+}

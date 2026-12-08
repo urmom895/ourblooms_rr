@@ -1,0 +1,100 @@
+
+.login-page {
+  display: grid;
+  grid-template-columns: 55% 45%;
+  min-height: 80vh;
+  align-items: center;
+  padding: 50px 7%;
+  gap: 40px;
+}
+
+.login-page .auth-image img {
+  width: 100%;
+  height: 650px;
+  object-fit: cover;
+}
+
+.login-page .auth-content {
+  width: 100%;
+  max-width: 450px;
+}
+
+.login-page .auth-content h1 {
+  margin-bottom: 15px;
+}
+
+.login-page .auth-content .paragraph2 {
+  margin-bottom: 25px;
+}
+
+.login-page .auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.login-page .auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.login-page .auth-field label {
+  font-size: 16px;
+}
+
+.login-page .auth-field input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #222;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.login-page .yellow-button {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.login-page .auth-link {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.login-page .auth-link a {
+  color: #8b3b70;
+  text-decoration: none;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  .login-page {
+    grid-template-columns: 1fr;
+    padding: 40px 7%;
+    gap: 30px;
+  }
+
+  .login-page .auth-image img {
+    height: 400px;
+  }
+
+  .login-page .auth-content {
+    max-width: 100%;
+  }
+}
+
+/* PHONE */
+@media (max-width: 600px) {
+  .login-page {
+    padding: 25px 5%;
+    gap: 20px;
+  }
+
+  .login-page .auth-image img {
+    height: 250px;
+  }
+
+  .login-page .auth-field input {
+    padding: 10px;
+  }
+}
